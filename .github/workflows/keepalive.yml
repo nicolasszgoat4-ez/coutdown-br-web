@@ -8,5 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: ping servidor
-        run: curl -s -o /dev/null -w "%{http_code}
-" --max-time 50 https://coutdown-brasil.onrender.com/ || true
+        run: curl -s -o /dev/null -w "%{http_code}\n" --max-time 50 https://coutdown-brasil.onrender.com/ || true
